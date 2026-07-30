@@ -1,0 +1,253 @@
+IQ-TREE multicore version 2.2.6 COVID-edition for Linux 64-bit built Dec  8 2023
+Developed by Bui Quang Minh, James Barbetti, Nguyen Lam Tung,
+Olga Chernomor, Heiko Schmidt, Dominik Schrempf, Michael Woodhams, Ly Trong Nhan.
+
+Host:    Mattia (AVX512, FMA3, 7 GB RAM)
+Command: iqtree -s noout_trimmed_modified.fas -m HKY+I+G4 -seed 1 --threads-max 2 -B 1000
+Seed:    1 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sat Nov 30 15:13:14 2024
+Kernel:  AVX+FMA - 1 threads (8 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 8 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading alignment file noout_trimmed_modified.fas ... Fasta format detected
+Reading fasta file: done in 0.000508962 secs
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.000167976 secs
+Alignment has 19 sequences with 407 columns, 188 distinct patterns
+197 parsimony-informative, 4 singleton sites, 206 constant sites
+                                                                                                                                                Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.1624e-05 secs
+   1  MDV_1STM                                                                                                                                          0.00%    passed     61.97%
+   2  MDV_3M                                                                                                                                            0.00%    passed     61.97%
+   3  MDV_M2                                                                                                                                            0.00%    passed     61.97%
+   4  MDV_FM1                                                                                                                                           0.00%    passed     61.45%
+   5  AB741912_1_Gordionus_chinensis_mitochondrial_COI_gene_for_cytochrome_oxidase_subunit_I_partial_cds_specimen_voucher_personal_Takuya_Sato_TS287    0.00%    passed     49.95%
+   6  AB647253_1_Gordionus_sp_ZMH_V13318_mitochondrial_COI_gene_for_Cytochrome_Oxidase_Subunit_I_partial_cds                                            0.00%    passed     59.98%
+   7  AB741951_1_Gordionus_chinensis_mitochondrial_COI_gene_for_cytochrome_oxidase_subunit_I_partial_cds_specimen_voucher_personal_Takuya_Sato_TS263    0.00%    passed     59.98%
+   8  AB647252_1_Gordionus_kii_mitochondrial_COI_gene_for_Cytochrome_Oxidase_Subunit_I_partial_cds                                                      0.00%    passed     49.95%
+   9  AB741923_1_Gordionus_chinensis_mitochondrial_COI_gene_for_cytochrome_oxidase_subunit_I_partial_cds_specimen_voucher_personal_Takuya_Sato_TS211    0.00%    passed     52.72%
+  10  MG257766_1_87-1619_UNVERIFIED_Gordionus_wolterstorffii_mitochondrion_sequence                                                                     0.00%    passed     34.13%
+  11  MW421769_1_Gordionus_wolterstorffii_voucher_FOMNH20464_cytochrome_c_oxidase_subunit_I_COX1_gene_partial_cds_mitochondrial                         0.00%    passed     27.18%
+  12  MW421771_1_Gordionus_wolterstorffii_voucher_HWML-112136_cytochrome_c_oxidase_subunit_I_COX1_gene_partial_cds_mitochondrial                        0.00%    passed     24.57%
+  13  MH349466_1_Gordionus_violaceus_isolate_N346B_cytochrome_oxidase_subunit_I_COI_gene_partial_cds_mitochondrial                                      0.00%    passed     70.98%
+  14  MH349467_1_Gordionus_violaceus_isolate_N346A_cytochrome_oxidase_subunit_I_COI_gene_partial_cds_mitochondrial                                      0.00%    passed     72.77%
+  15  NC_044095_1_1-1542_Gordionus_alpestris_mitochondrion_complete_genome                                                                              0.00%    failed      4.20%
+  16  OR136462_1_Gordionus_sp_m_RMFG-2023_voucher_Gordionus_montsenyensis_Nem3_cytochrome_c_oxidase_subunit_I_COX1_gene_partial_cds_mitochondrial       0.00%    failed      1.16%
+  17  OR136460_1_Gordionus_sp__m_RMFG-2023_voucher_Gordionus_montsenyensis_Nem6_cytochrome_c_oxidase_subunit_I__COX1__gene_partial_cds_mitochondrial    0.00%    failed      1.16%
+  18  KY172788_1_Gordionus_maori_isolate_OM01_cytochrome_oxidase_subunit_1_coi_gene_partial_cds_mitochondrial                                           0.00%    passed     17.15%
+  19  KY172814_1_Gordionus_maori_isolate_ID04_cytochrome_oxidase_subunit_1_coi_gene_partial_cds_mitochondrial                                           0.00%    failed      3.65%
+****  TOTAL                                                                                                                                             0.00%  4 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: MDV_3M is identical to MDV_1STM but kept for subsequent analysis
+NOTE: AB741951_1_Gordionus_chinensis_mitochondrial_COI_gene_for_cytochrome_oxidase_subunit_I_partial_cds_specimen_voucher_personal_Takuya_Sato_TS263 is identical to AB647253_1_Gordionus_sp_ZMH_V13318_mitochondrial_COI_gene_for_Cytochrome_Oxidase_Subunit_I_partial_cds but kept for subsequent analysis
+NOTE: OR136460_1_Gordionus_sp__m_RMFG-2023_voucher_Gordionus_montsenyensis_Nem6_cytochrome_c_oxidase_subunit_I__COX1__gene_partial_cds_mitochondrial is identical to OR136462_1_Gordionus_sp_m_RMFG-2023_voucher_Gordionus_montsenyensis_Nem3_cytochrome_c_oxidase_subunit_I_COX1_gene_partial_cds_mitochondrial but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.000361614 secs
+Identifying sites to remove: done in 0.000109647 secs
+NOTE: 1 identical sequences (see below) will be ignored for subsequent analysis
+NOTE: MDV_M2 (identical to MDV_1STM) is ignored but added at the end
+Alignment was printed to noout_trimmed_modified.fas.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to noout_trimmed_modified.fas.uniqueseq.phy
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.002 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 1)...
+
+NOTE: 1 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+Thoroughly optimizing +I+G parameters from 10 start values...
+Init pinv, alpha: 0.000, 1.000 / Estimate: 0.000, 0.296 / LogL: -2399.192
+Init pinv, alpha: 0.056, 1.000 / Estimate: 0.059, 0.331 / LogL: -2398.818
+Init pinv, alpha: 0.112, 1.000 / Estimate: 0.127, 0.379 / LogL: -2398.005
+Init pinv, alpha: 0.169, 1.000 / Estimate: 0.466, 2.370 / LogL: -2389.750
+Init pinv, alpha: 0.225, 1.000 / Estimate: 0.467, 2.494 / LogL: -2389.718
+Init pinv, alpha: 0.281, 1.000 / Estimate: 0.466, 2.386 / LogL: -2389.745
+Init pinv, alpha: 0.337, 1.000 / Estimate: 0.467, 2.486 / LogL: -2389.719
+Init pinv, alpha: 0.394, 1.000 / Estimate: 0.466, 2.390 / LogL: -2389.741
+Init pinv, alpha: 0.450, 1.000 / Estimate: 0.468, 2.499 / LogL: -2389.723
+Init pinv, alpha: 0.506, 1.000 / Estimate: 0.469, 2.589 / LogL: -2389.709
+Optimal pinv,alpha: 0.469, 2.589 / LogL: -2389.709
+
+Parameters optimization took 0.215 sec
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.000788603 secs using 87.37% CPU
+Computing ML distances took 0.001368 sec (of wall-clock time) 0.000763 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 2.5909e-05 secs using 84.91% CPU
+Constructing RapidNJ tree: done in 5.7049e-05 secs using 103.4% CPU
+Computing RapidNJ tree took 0.000526 sec (of wall-clock time) 0.000161 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -2388.393
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.052 second
+Computing log-likelihood of 98 initial trees ... 0.058 seconds
+Current best score: -2388.393
+
+Do NNI search on 20 best initial trees
+Optimizing NNI: done in 0.00320523 secs using 99.9% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -2388.370
+Optimizing NNI: done in 0.0043139 secs using 99.96% CPU
+Optimizing NNI: done in 0.00379863 secs using 99.98% CPU
+Optimizing NNI: done in 0.00395217 secs using 99.97% CPU
+Optimizing NNI: done in 0.00460402 secs using 99.96% CPU
+Optimizing NNI: done in 0.0045896 secs using 99.99% CPU
+Optimizing NNI: done in 0.00508249 secs using 99.97% CPU
+Optimizing NNI: done in 0.00504573 secs using 99.97% CPU
+Optimizing NNI: done in 0.00601683 secs using 99.97% CPU
+Optimizing NNI: done in 0.00623021 secs using 99.98% CPU
+Iteration 10 / LogL: -2388.694 / Time: 0h:0m:0s
+Optimizing NNI: done in 0.00612755 secs using 99.99% CPU
+Optimizing NNI: done in 0.00738599 secs using 99.97% CPU
+Optimizing NNI: done in 0.0074925 secs using 93.29% CPU
+Optimizing NNI: done in 0.00862101 secs using 99.98% CPU
+Optimizing NNI: done in 0.00596684 secs using 99.99% CPU
+Optimizing NNI: done in 0.00757698 secs using 99.99% CPU
+Optimizing NNI: done in 0.00727467 secs using 99.48% CPU
+Optimizing NNI: done in 0.00931029 secs using 99.99% CPU
+Optimizing NNI: done in 0.00856089 secs using 99.99% CPU
+Optimizing NNI: done in 0.0074874 secs using 92.1% CPU
+Iteration 20 / LogL: -2388.911 / Time: 0h:0m:0s
+Finish initializing candidate tree set (2)
+Current best tree score: -2388.370 / CPU time: 0.259
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Optimizing NNI: done in 0.0128697 secs
+Optimizing NNI: done in 0.0124391 secs using 98.88% CPU
+Optimizing NNI: done in 0.0125978 secs using 99.99% CPU
+Optimizing NNI: done in 0.0136571 secs using 99.98% CPU
+Optimizing NNI: done in 0.0120994 secs using 99.99% CPU
+Optimizing NNI: done in 0.00743402 secs using 99.99% CPU
+Optimizing NNI: done in 0.01409 secs using 99.99% CPU
+Optimizing NNI: done in 0.0105639 secs using 99.99% CPU
+Optimizing NNI: done in 0.00997479 secs using 99.97% CPU
+Optimizing NNI: done in 0.00470191 secs using 92.69% CPU
+Iteration 30 / LogL: -2388.373 / Time: 0h:0m:0s (0h:0m:1s left)
+Optimizing NNI: done in 0.0118885 secs using 99.62% CPU
+Optimizing NNI: done in 0.0132161 secs using 99.98% CPU
+Optimizing NNI: done in 0.00815115 secs using 99.99% CPU
+Optimizing NNI: done in 0.0154915 secs using 99.98% CPU
+Optimizing NNI: done in 0.00885538 secs using 99.98% CPU
+Optimizing NNI: done in 0.0118882 secs using 99.99% CPU
+Optimizing NNI: done in 0.00543773 secs using 99.93% CPU
+Optimizing NNI: done in 0.0095425 secs using 99.98% CPU
+Optimizing NNI: done in 0.00858705 secs using 99.98% CPU
+Optimizing NNI: done in 0.0107364 secs using 99.99% CPU
+Iteration 40 / LogL: -2388.934 / Time: 0h:0m:0s (0h:0m:1s left)
+Optimizing NNI: done in 0.0125846 secs using 99.99% CPU
+Optimizing NNI: done in 0.0113992 secs using 99.99% CPU
+Optimizing NNI: done in 0.0112415 secs using 99.99% CPU
+Optimizing NNI: done in 0.0149304 secs using 99.99% CPU
+Optimizing NNI: done in 0.0110831 secs using 99.99% CPU
+Optimizing NNI: done in 0.0107545 secs using 99.98% CPU
+Optimizing NNI: done in 0.0137506 secs using 99.99% CPU
+Optimizing NNI: done in 0.0151841 secs using 99.99% CPU
+Optimizing NNI: done in 0.00993163 secs using 99.98% CPU
+Optimizing NNI: done in 0.00777835 secs using 99.98% CPU
+Iteration 50 / LogL: -2389.582 / Time: 0h:0m:0s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -2417.085
+Optimizing NNI: done in 0.012863 secs using 99.51% CPU
+Optimizing NNI: done in 0.011956 secs using 99.98% CPU
+Optimizing NNI: done in 0.0106558 secs using 97.2% CPU
+Optimizing NNI: done in 0.0106099 secs using 99.99% CPU
+Optimizing NNI: done in 0.00862067 secs using 99.98% CPU
+Optimizing NNI: done in 0.012057 secs using 99.99% CPU
+Optimizing NNI: done in 0.0119661 secs using 99.98% CPU
+Optimizing NNI: done in 0.00708429 secs using 99.97% CPU
+Optimizing NNI: done in 0.0132094 secs using 99.99% CPU
+Optimizing NNI: done in 0.00635446 secs using 99.95% CPU
+Iteration 60 / LogL: -2388.808 / Time: 0h:0m:1s (0h:0m:0s left)
+Optimizing NNI: done in 0.00773973 secs using 97.51% CPU
+Optimizing NNI: done in 0.0107765 secs using 99.59% CPU
+Optimizing NNI: done in 0.0143875 secs using 99.98% CPU
+Optimizing NNI: done in 0.0109849 secs using 99.96% CPU
+Optimizing NNI: done in 0.0131524 secs using 99.99% CPU
+Optimizing NNI: done in 0.0103573 secs using 99.99% CPU
+Optimizing NNI: done in 0.00863423 secs using 99.95% CPU
+Optimizing NNI: done in 0.0131373 secs using 99.98% CPU
+Optimizing NNI: done in 0.0121625 secs using 99.99% CPU
+Optimizing NNI: done in 0.0149629 secs using 99.99% CPU
+Iteration 70 / LogL: -2393.123 / Time: 0h:0m:1s (0h:0m:0s left)
+Optimizing NNI: done in 0.0109828 secs using 99.98% CPU
+Optimizing NNI: done in 0.0110531 secs using 99.99% CPU
+Optimizing NNI: done in 0.0136765 secs using 100% CPU
+Optimizing NNI: done in 0.0126797 secs using 99.99% CPU
+Optimizing NNI: done in 0.0155831 secs using 99.99% CPU
+Optimizing NNI: done in 0.0103477 secs using 99.98% CPU
+Optimizing NNI: done in 0.0140731 secs using 99.99% CPU
+Optimizing NNI: done in 0.00879143 secs using 100% CPU
+Optimizing NNI: done in 0.019367 secs using 99.99% CPU
+Optimizing NNI: done in 0.00746694 secs using 99.99% CPU
+Iteration 80 / LogL: -2389.682 / Time: 0h:0m:1s (0h:0m:0s left)
+Optimizing NNI: done in 0.0108875 secs using 99.99% CPU
+Optimizing NNI: done in 0.010922 secs using 99.99% CPU
+Optimizing NNI: done in 0.0107388 secs using 13.09% CPU
+Optimizing NNI: done in 0.0110767 secs using 99.97% CPU
+Optimizing NNI: done in 0.0101532 secs using 100% CPU
+Optimizing NNI: done in 0.00915332 secs using 99.99% CPU
+Optimizing NNI: done in 0.0134568 secs using 99.99% CPU
+Optimizing NNI: done in 0.00959964 secs using 99.98% CPU
+Optimizing NNI: done in 0.00968548 secs using 99.97% CPU
+Optimizing NNI: done in 0.00918226 secs using 99.98% CPU
+Iteration 90 / LogL: -2388.594 / Time: 0h:0m:1s (0h:0m:0s left)
+Optimizing NNI: done in 0.0121549 secs using 97.98% CPU
+Optimizing NNI: done in 0.0115566 secs using 99.99% CPU
+Optimizing NNI: done in 0.0047362 secs using 99.97% CPU
+Optimizing NNI: done in 0.00754317 secs using 99.97% CPU
+Optimizing NNI: done in 0.0107662 secs using 100% CPU
+Optimizing NNI: done in 0.0147993 secs using 99.99% CPU
+Optimizing NNI: done in 0.0146504 secs using 99.99% CPU
+Optimizing NNI: done in 0.0166484 secs using 99.99% CPU
+Optimizing NNI: done in 0.0125171 secs using 99.99% CPU
+Optimizing NNI: done in 0.0180279 secs using 99.95% CPU
+Iteration 100 / LogL: -2393.216 / Time: 0h:0m:1s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -2416.930
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+Optimizing NNI: done in 0.0108679 secs using 99.7% CPU
+Optimizing NNI: done in 0.00844702 secs using 99.86% CPU
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:0m:1s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -2388.370
+Optimal log-likelihood: -2388.366
+Rate parameters:  A-C: 1.00000  A-G: 4.31888  A-T: 1.00000  C-G: 1.00000  C-T: 4.31888  G-T: 1.00000
+Base frequencies:  A: 0.249  C: 0.246  G: 0.143  T: 0.363
+Proportion of invariable sites: 0.467
+Gamma shape alpha: 2.594
+Parameters optimization took 1 rounds (0.004 sec)
+BEST SCORE FOUND : -2388.366
+Creating bootstrap support values...
+Split supports printed to NEXUS file noout_trimmed_modified.fas.splits.nex
+Total tree length: 2.423
+
+Total number of iterations: 102
+CPU time used for tree search: 1.356 sec (0h:0m:1s)
+Wall-clock time used for tree search: 1.449 sec (0h:0m:1s)
+Total CPU time used: 1.598 sec (0h:0m:1s)
+Total wall-clock time used: 1.773 sec (0h:0m:1s)
+
+Computing bootstrap consensus tree...
+Reading input file noout_trimmed_modified.fas.splits.nex...
+18 taxa and 97 splits.
+Consensus tree written to noout_trimmed_modified.fas.contree
+Reading input trees file noout_trimmed_modified.fas.contree
+Log-likelihood of consensus tree: -2388.369
+
+Analysis results written to: 
+  IQ-TREE report:                noout_trimmed_modified.fas.iqtree
+  Maximum-likelihood tree:       noout_trimmed_modified.fas.treefile
+  Likelihood distances:          noout_trimmed_modified.fas.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          noout_trimmed_modified.fas.splits.nex
+  Consensus tree:                noout_trimmed_modified.fas.contree
+  Screen log file:               noout_trimmed_modified.fas.log
+
+Date and Time: Sat Nov 30 15:13:16 2024

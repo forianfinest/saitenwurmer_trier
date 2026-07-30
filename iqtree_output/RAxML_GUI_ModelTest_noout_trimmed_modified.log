@@ -1,0 +1,210 @@
+Physical cores: 4
+Logical cores:  8
+Memory:         15.8GB
+Extensions:     AVX
+
+WARNING: Partition DATA: Sequences MDV_1STM and MDV_3M are identical
+WARNING: Partition DATA: Sequences MDV_1STM and MDV_M2 are identical
+WARNING: Partition DATA: Sequences AB647253_1_Gordionus_sp_ZMH_V13318_mitochondrial_COI_gene_for_Cytochrome_Oxidase_Subunit_I_partial_cds and AB741951_1_Gordionus_chinensis_mitochondrial_COI_gene_for_cytochrome_oxidase_subunit_I_partial_cds_specimen_voucher_personal_Takuya_Sato_TS263 are identical
+WARNING: Partition DATA: Sequences OR136462_1_Gordionus_sp_m_RMFG-2023_voucher_Gordionus_montsenyensis_Nem3_cytochrome_c_oxidase_subunit_I_COX1_gene_partial_cds_mitochondrial and OR136460_1_Gordionus_sp__m_RMFG-2023_voucher_Gordionus_montsenyensis_Nem6_cytochrome_c_oxidase_subunit_I__COX1__gene_partial_cds_mitochondrial are identical
+WARNING: MSA has not enough sites to infer reliable results
+Creating new checkpoint file: D:\stuff\gordionus_check\RAxML_GUI_ModelTest_noout_trimmed_modified.ckp
+--------------------------------------------------------------------------------
+ModelTest-NG v0.1.7
+
+Input data:
+  MSA:        D:\stuff\gordionus_check\no_out\noout_trimmed_modified.fas
+  Tree:       Maximum parsimony
+    file:           -
+  #taxa:            19
+  #sites:           407
+  #patterns:        188
+  Max. thread mem:  1 MB
+
+Output:
+  Log:           D:\stuff\gordionus_check\RAxML_GUI_ModelTest_noout_trimmed_modified.log
+  Starting tree: D:\stuff\gordionus_check\RAxML_GUI_ModelTest_noout_trimmed_modified.tree
+  Results:       D:\stuff\gordionus_check\RAxML_GUI_ModelTest_noout_trimmed_modified.out
+
+Selection options:
+  # dna schemes:      11
+  # dna models:       88
+  include model parameters:
+    Uniform:         true
+    p-inv (+I):      true
+    gamma (+G):      true
+    both (+I+G):     true
+    free rates (+R): false
+    fixed freqs:     true
+    estimated freqs: true
+    #categories:     4
+  gamma rates mode:   mean
+  asc bias:           none
+  epsilon (opt):      0.01
+  epsilon (par):      0.05
+  keep branches:      false
+
+Additional options:
+  verbosity:        very low
+  threads:          2/4
+  RNG seed:         12345
+  subtree repeats:  enabled
+--------------------------------------------------------------------------------
+modeltest-ng was called as follows: 
+>> /usr/bin/modeltest-ng -d nt -i D:\stuff\gordionus_check\no_out\noout_trimmed_modified.fas -o D:\stuff\gordionus_check\RAxML_GUI_ModelTest_noout_trimmed_modified --force -p 2 
+
+
+Partition 1/1
+
+ ----ID---  ----MODEL---- ---Time--- -Elapsed--- -------LnL------- -Alpha- -P-inv-
+
+Computation of likelihood scores completed. It took 0h:00:25
+
+BIC       model              K            lnL          score          delta    weight
+--------------------------------------------------------------------------------
+       1  HKY+I+G4           6     -2381.7754      5009.9121         0.0000    0.6489
+       2  TPM1uf+I+G4        7     -2380.9233      5014.2168         4.3048    0.0754
+       3  TPM3uf+I+G4        7     -2381.0890      5014.5482         4.6361    0.0639
+       4  HKY+I              5     -2387.1184      5014.5894         4.6773    0.0626
+       5  TrN+I+G4           7     -2381.3838      5015.1377         5.2257    0.0476
+       6  TPM2uf+I+G4        7     -2381.5427      5015.4555         5.5434    0.0406
+       7  TPM3uf+I           6     -2385.5252      5017.4118         7.4997    0.0153
+       8  TPM1uf+I           6     -2385.5625      5017.4863         7.5742    0.0147
+       9  TPM2uf+I           6     -2386.2543      5018.8699         8.9578    0.0074
+      10  TrN+I              6     -2386.3334      5019.0281         9.1160    0.0068
+--------------------------------------------------------------------------------
+Best model according to BIC
+---------------------------
+Model:              HKY+I+G4
+lnL:                -2381.7754
+Frequencies:        0.2910 0.2168 0.1155 0.3767
+Subst. Rates:       1.0000 5.2126 1.0000 1.0000 5.2126 1.0000 
+Inv. sites prop:    0.4583
+Gamma shape:        2.0739
+Score:              5009.9121
+Weight:             0.6489
+---------------------------
+Parameter importances
+---------------------------
+P.Inv:              0.1097
+Gamma:              0.0010
+Gamma-Inv:          0.8892
+Frequencies:        1.0000
+---------------------------
+Model averaged estimates
+---------------------------
+P.Inv:              0.4683
+Alpha:              0.2794
+Alpha-P.Inv:        2.1251
+P.Inv-Alpha:        0.4600
+Frequencies:        0.2902 0.2180 0.1156 0.3762 
+
+Commands:
+  > phyml  -i D:\stuff\gordionus_check\no_out\noout_trimmed_modified.fas -m 010010 -f m -v e -a e -c 4 -o tlr
+  > raxmlHPC-SSE3 -s D:\stuff\gordionus_check\no_out\noout_trimmed_modified.fas -m GTRGAMMAIX -n EXEC_NAME -p PARSIMONY_SEED
+  > raxml-ng --msa D:\stuff\gordionus_check\no_out\noout_trimmed_modified.fas --model HKY+I+G4
+  > paup -s D:\stuff\gordionus_check\no_out\noout_trimmed_modified.fas
+  > iqtree -s D:\stuff\gordionus_check\no_out\noout_trimmed_modified.fas -m HKY+I+G4
+
+AIC       model              K            lnL          score          delta    weight
+--------------------------------------------------------------------------------
+       1  HKY+I+G4           6     -2381.7754      4845.5507         0.0000    0.2029
+       2  TPM1uf+I+G4        7     -2380.9233      4845.8467         0.2959    0.1750
+       3  TPM3uf+I+G4        7     -2381.0890      4846.1780         0.6273    0.1483
+       4  TrN+I+G4           7     -2381.3838      4846.7676         1.2169    0.1104
+       5  TIM1+I+G4          8     -2380.5373      4847.0746         1.5239    0.0947
+       6  TPM2uf+I+G4        7     -2381.5427      4847.0853         1.5346    0.0942
+       7  TIM3+I+G4          8     -2380.6459      4847.2917         1.7410    0.0850
+       8  TIM2+I+G4          8     -2381.3601      4848.7202         3.1694    0.0416
+       9  GTR+I+G4          10     -2380.2752      4850.5504         4.9997    0.0167
+      10  TVM+I+G4           9     -2382.5025      4853.0049         7.4542    0.0049
+--------------------------------------------------------------------------------
+Best model according to AIC
+---------------------------
+Model:              HKY+I+G4
+lnL:                -2381.7754
+Frequencies:        0.2910 0.2168 0.1155 0.3767
+Subst. Rates:       1.0000 5.2126 1.0000 1.0000 5.2126 1.0000 
+Inv. sites prop:    0.4583
+Gamma shape:        2.0739
+Score:              4845.5507
+Weight:             0.2029
+---------------------------
+Parameter importances
+---------------------------
+P.Inv:              0.0260
+Gamma:              0.0001
+Gamma-Inv:          0.9738
+Frequencies:        1.0000
+---------------------------
+Model averaged estimates
+---------------------------
+P.Inv:              0.4710
+Alpha:              0.2778
+Alpha-P.Inv:        2.2347
+P.Inv-Alpha:        0.4634
+Frequencies:        0.2898 0.2198 0.1148 0.3756 
+
+Commands:
+  > phyml  -i D:\stuff\gordionus_check\no_out\noout_trimmed_modified.fas -m 010010 -f m -v e -a e -c 4 -o tlr
+  > raxmlHPC-SSE3 -s D:\stuff\gordionus_check\no_out\noout_trimmed_modified.fas -m GTRGAMMAIX -n EXEC_NAME -p PARSIMONY_SEED
+  > raxml-ng --msa D:\stuff\gordionus_check\no_out\noout_trimmed_modified.fas --model HKY+I+G4
+  > paup -s D:\stuff\gordionus_check\no_out\noout_trimmed_modified.fas
+  > iqtree -s D:\stuff\gordionus_check\no_out\noout_trimmed_modified.fas -m HKY+I+G4
+
+AICc      model              K            lnL          score          delta    weight
+--------------------------------------------------------------------------------
+       1  HKY+I+G4           6     -2381.7754      4854.5507         0.0000    0.2252
+       2  TPM1uf+I+G4        7     -2380.9233      4854.8467         0.2959    0.1943
+       3  TPM3uf+I+G4        7     -2381.0890      4855.1780         0.6273    0.1646
+       4  TrN+I+G4           7     -2381.3838      4855.7676         1.2169    0.1226
+       5  TPM2uf+I+G4        7     -2381.5427      4856.0853         1.5346    0.1046
+       6  TIM1+I+G4          8     -2380.5373      4857.0746         2.5239    0.0638
+       7  TIM3+I+G4          8     -2380.6459      4857.2917         2.7410    0.0572
+       8  TIM2+I+G4          8     -2381.3601      4858.7202         4.1694    0.0280
+       9  GTR+I+G4          10     -2380.2752      4861.5504         6.9997    0.0068
+      10  TPM3uf+I           6     -2385.5252      4862.0504         7.4997    0.0053
+--------------------------------------------------------------------------------
+Best model according to AICc
+---------------------------
+Model:              HKY+I+G4
+lnL:                -2381.7754
+Frequencies:        0.2910 0.2168 0.1155 0.3767
+Subst. Rates:       1.0000 5.2126 1.0000 1.0000 5.2126 1.0000 
+Inv. sites prop:    0.4583
+Gamma shape:        2.0739
+Score:              4854.5507
+Weight:             0.2252
+---------------------------
+Parameter importances
+---------------------------
+P.Inv:              0.0296
+Gamma:              0.0002
+Gamma-Inv:          0.9703
+Frequencies:        1.0000
+---------------------------
+Model averaged estimates
+---------------------------
+P.Inv:              0.4703
+Alpha:              0.2781
+Alpha-P.Inv:        2.2250
+P.Inv-Alpha:        0.4632
+Frequencies:        0.2900 0.2194 0.1150 0.3755 
+
+Commands:
+  > phyml  -i D:\stuff\gordionus_check\no_out\noout_trimmed_modified.fas -m 010010 -f m -v e -a e -c 4 -o tlr
+  > raxmlHPC-SSE3 -s D:\stuff\gordionus_check\no_out\noout_trimmed_modified.fas -m GTRGAMMAIX -n EXEC_NAME -p PARSIMONY_SEED
+  > raxml-ng --msa D:\stuff\gordionus_check\no_out\noout_trimmed_modified.fas --model HKY+I+G4
+  > paup -s D:\stuff\gordionus_check\no_out\noout_trimmed_modified.fas
+  > iqtree -s D:\stuff\gordionus_check\no_out\noout_trimmed_modified.fas -m HKY+I+G4
+Summary:
+
+Partition 1/1:
+                         Model         Score        Weight
+----------------------------------------------------------
+       BIC            HKY+I+G4     5009.9121        0.6489
+       AIC            HKY+I+G4     4845.5507        0.2029
+      AICc            HKY+I+G4     4854.5507        0.2252
+
+Execution results written to D:\stuff\gordionus_check\RAxML_GUI_ModelTest_noout_trimmed_modified.out
+Starting tree written to D:\stuff\gordionus_check\RAxML_GUI_ModelTest_noout_trimmed_modified.tree

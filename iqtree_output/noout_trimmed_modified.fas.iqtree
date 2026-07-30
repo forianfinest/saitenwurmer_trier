@@ -1,0 +1,209 @@
+IQ-TREE 2.2.6 COVID-edition built Dec  8 2023
+
+Input file name: noout_trimmed_modified.fas
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 19 sequences with 407 nucleotide sites
+Number of constant sites: 206 (= 50.6143% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 206 (= 50.6143% of all sites)
+Number of parsimony informative sites: 197
+Number of distinct site patterns: 188
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: HKY+F+I+G4
+
+Rate parameter R:
+
+  A-C: 1.0000
+  A-G: 4.3189
+  A-T: 1.0000
+  C-G: 1.0000
+  C-T: 4.3189
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.2486
+  pi(C) = 0.2456
+  pi(G) = 0.1425
+  pi(T) = 0.3634
+
+Rate matrix Q:
+
+  A   -0.7884    0.1581    0.3963     0.234
+  C    0.1601    -1.262   0.09176     1.011
+  G    0.6913    0.1581    -1.083     0.234
+  T    0.1601    0.6829   0.09176   -0.9347
+
+Model of rate heterogeneity: Invar+Gamma with 4 categories
+Proportion of invariable sites: 0.4667
+Gamma shape alpha: 2.594
+
+ Category  Relative_rate  Proportion
+  0         0              0.4667
+  1         0.6661         0.1333
+  2         1.324          0.1333
+  3         2.025          0.1333
+  4         3.486          0.1333
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -2388.3656 (s.e. 87.3686)
+Unconstrained log-likelihood (without tree): -1601.6156
+Number of free parameters (#branches + #model parameters): 39
+Akaike information criterion (AIC) score: 4854.7313
+Corrected Akaike information criterion (AICc) score: 4863.2326
+Bayesian information criterion (BIC) score: 5011.0750
+
+Total tree length (sum of branch lengths): 2.4225
+Sum of internal branch lengths: 1.9690 (81.2807% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0025) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'MDV_1STM' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++**MDV_1STM
+|
++**MDV_3M
+|
+|  +**MDV_FM1
++--| (90)
+   |                     +**AB741912_1_Gordionus_chinensis_mitochondrial_COI_gene_for_cytochrome_oxidase_subunit_I_partial_cds_specimen_voucher_personal_Takuya_Sato_TS287
+   |           +---------| (91)
+   |           |         |        +**AB647253_1_Gordionus_sp_ZMH_V13318_mitochondrial_COI_gene_for_Cytochrome_Oxidase_Subunit_I_partial_cds
+   |           |         |     +**| (80)
+   |           |         |     |  +**AB741951_1_Gordionus_chinensis_mitochondrial_COI_gene_for_cytochrome_oxidase_subunit_I_partial_cds_specimen_voucher_personal_Takuya_Sato_TS263
+   |           |         |  +**| (46)
+   |           |         |  |  +--AB741923_1_Gordionus_chinensis_mitochondrial_COI_gene_for_cytochrome_oxidase_subunit_I_partial_cds_specimen_voucher_personal_Takuya_Sato_TS211
+   |           |         +--| (54)
+   |           |            +**AB647252_1_Gordionus_kii_mitochondrial_COI_gene_for_Cytochrome_Oxidase_Subunit_I_partial_cds
+   +-----------| (100)
+               |                               +**MG257766_1_87-1619_UNVERIFIED_Gordionus_wolterstorffii_mitochondrion_sequence
+               |                +--------------| (100)
+               |                |              |  +**MW421769_1_Gordionus_wolterstorffii_voucher_FOMNH20464_cytochrome_c_oxidase_subunit_I_COX1_gene_partial_cds_mitochondrial
+               |                |              +--| (90)
+               |                |                 +--MW421771_1_Gordionus_wolterstorffii_voucher_HWML-112136_cytochrome_c_oxidase_subunit_I_COX1_gene_partial_cds_mitochondrial
+               |          +-----| (88)
+               |          |     |           +--MH349466_1_Gordionus_violaceus_isolate_N346B_cytochrome_oxidase_subunit_I_COI_gene_partial_cds_mitochondrial
+               |          |     +-----------| (99)
+               |          |                 +**MH349467_1_Gordionus_violaceus_isolate_N346A_cytochrome_oxidase_subunit_I_COI_gene_partial_cds_mitochondrial
+               +----------| (97)
+                          |                    +--NC_044095_1_1-1542_Gordionus_alpestris_mitochondrion_complete_genome
+                          |        +-----------| (99)
+                          |        |           |  +**OR136462_1_Gordionus_sp_m_RMFG-2023_voucher_Gordionus_montsenyensis_Nem3_cytochrome_c_oxidase_subunit_I_COX1_gene_partial_cds_mitochondrial
+                          |        |           +--| (89)
+                          |        |              +**OR136460_1_Gordionus_sp__m_RMFG-2023_voucher_Gordionus_montsenyensis_Nem6_cytochrome_c_oxidase_subunit_I__COX1__gene_partial_cds_mitochondrial
+                          +--------| (90)
+                                   |             +-----------KY172788_1_Gordionus_maori_isolate_OM01_cytochrome_oxidase_subunit_1_coi_gene_partial_cds_mitochondrial
+                                   +-------------| (98)
+                                                 +-----KY172814_1_Gordionus_maori_isolate_ID04_cytochrome_oxidase_subunit_1_coi_gene_partial_cds_mitochondrial
+
+Tree in newick format:
+
+(MDV_1STM:0.0000010035,MDV_3M:0.0000010035,(MDV_FM1:0.0000022096,((AB741912_1_Gordionus_chinensis_mitochondrial_COI_gene_for_cytochrome_oxidase_subunit_I_partial_cds_specimen_voucher_personal_Takuya_Sato_TS287:0.0000024642,(((AB647253_1_Gordionus_sp_ZMH_V13318_mitochondrial_COI_gene_for_Cytochrome_Oxidase_Subunit_I_partial_cds:0.0000010035,AB741951_1_Gordionus_chinensis_mitochondrial_COI_gene_for_cytochrome_oxidase_subunit_I_partial_cds_specimen_voucher_personal_Takuya_Sato_TS263:0.0000010035)80:0.0024568809,AB741923_1_Gordionus_chinensis_mitochondrial_COI_gene_for_cytochrome_oxidase_subunit_I_partial_cds_specimen_voucher_personal_Takuya_Sato_TS211:0.0049217499)46:0.0024504856,AB647252_1_Gordionus_kii_mitochondrial_COI_gene_for_Cytochrome_Oxidase_Subunit_I_partial_cds:0.0000025802)54:0.0098601215)91:0.1899408915,(((MG257766_1_87-1619_UNVERIFIED_Gordionus_wolterstorffii_mitochondrion_sequence:0.0000022127,(MW421769_1_Gordionus_wolterstorffii_voucher_FOMNH20464_cytochrome_c_oxidase_subunit_I_COX1_gene_partial_cds_mitochondrial:0.0024169678,MW421771_1_Gordionus_wolterstorffii_voucher_HWML-112136_cytochrome_c_oxidase_subunit_I_COX1_gene_partial_cds_mitochondrial:0.0049885868)90:0.0049825704)100:0.2828414862,(MH349466_1_Gordionus_violaceus_isolate_N346B_cytochrome_oxidase_subunit_I_COI_gene_partial_cds_mitochondrial:0.0211681751,MH349467_1_Gordionus_violaceus_isolate_N346A_cytochrome_oxidase_subunit_I_COI_gene_partial_cds_mitochondrial:0.0000022127)99:0.2272195420)88:0.1266097748,((NC_044095_1_1-1542_Gordionus_alpestris_mitochondrion_complete_genome:0.0410225825,(OR136462_1_Gordionus_sp_m_RMFG-2023_voucher_Gordionus_montsenyensis_Nem3_cytochrome_c_oxidase_subunit_I_COX1_gene_partial_cds_mitochondrial:0.0000010035,OR136460_1_Gordionus_sp__m_RMFG-2023_voucher_Gordionus_montsenyensis_Nem6_cytochrome_c_oxidase_subunit_I__COX1__gene_partial_cds_mitochondrial:0.0000010035)89:0.0356587080)99:0.2302687319,(KY172788_1_Gordionus_maori_isolate_OM01_cytochrome_oxidase_subunit_1_coi_gene_partial_cds_mitochondrial:0.2241979576,KY172814_1_Gordionus_maori_isolate_ID04_cytochrome_oxidase_subunit_1_coi_gene_partial_cds_mitochondrial:0.1166284041)98:0.2614500986)90:0.1707962649)97:0.2207558032)100:0.2393561845)90:0.0025027309);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -2388.368782
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++**MDV_1STM
+|
+|  +--MDV_3M
++--|
+|  |  +--MDV_FM1
+|  +--| (90)
+|     |                     +--AB741912_1_Gordionus_chinensis_mitochondrial_COI_gene_for_cytochrome_oxidase_subunit_I_partial_cds_specimen_voucher_personal_Takuya_Sato_TS287
+|     |           +---------| (91)
+|     |           |         |        +--AB647253_1_Gordionus_sp_ZMH_V13318_mitochondrial_COI_gene_for_Cytochrome_Oxidase_Subunit_I_partial_cds
+|     |           |         |     +--| (80)
+|     |           |         |     |  +--AB741951_1_Gordionus_chinensis_mitochondrial_COI_gene_for_cytochrome_oxidase_subunit_I_partial_cds_specimen_voucher_personal_Takuya_Sato_TS263
+|     |           |         |  +--| (46)
+|     |           |         |  |  +--AB741923_1_Gordionus_chinensis_mitochondrial_COI_gene_for_cytochrome_oxidase_subunit_I_partial_cds_specimen_voucher_personal_Takuya_Sato_TS211
+|     |           |         +--| (54)
+|     |           |            +--AB647252_1_Gordionus_kii_mitochondrial_COI_gene_for_Cytochrome_Oxidase_Subunit_I_partial_cds
+|     +-----------| (100)
+|                 |                               +--MG257766_1_87-1619_UNVERIFIED_Gordionus_wolterstorffii_mitochondrion_sequence
+|                 |                +--------------| (100)
+|                 |                |              |  +--MW421769_1_Gordionus_wolterstorffii_voucher_FOMNH20464_cytochrome_c_oxidase_subunit_I_COX1_gene_partial_cds_mitochondrial
+|                 |                |              +--| (90)
+|                 |                |                 +--MW421771_1_Gordionus_wolterstorffii_voucher_HWML-112136_cytochrome_c_oxidase_subunit_I_COX1_gene_partial_cds_mitochondrial
+|                 |          +-----| (88)
+|                 |          |     |           +--MH349466_1_Gordionus_violaceus_isolate_N346B_cytochrome_oxidase_subunit_I_COI_gene_partial_cds_mitochondrial
+|                 |          |     +-----------| (99)
+|                 |          |                 +--MH349467_1_Gordionus_violaceus_isolate_N346A_cytochrome_oxidase_subunit_I_COI_gene_partial_cds_mitochondrial
+|                 +----------| (97)
+|                            |                    +--NC_044095_1_1-1542_Gordionus_alpestris_mitochondrion_complete_genome
+|                            |        +-----------| (99)
+|                            |        |           |  +--OR136462_1_Gordionus_sp_m_RMFG-2023_voucher_Gordionus_montsenyensis_Nem3_cytochrome_c_oxidase_subunit_I_COX1_gene_partial_cds_mitochondrial
+|                            |        |           +--| (89)
+|                            |        |              +--OR136460_1_Gordionus_sp__m_RMFG-2023_voucher_Gordionus_montsenyensis_Nem6_cytochrome_c_oxidase_subunit_I__COX1__gene_partial_cds_mitochondrial
+|                            +--------| (90)
+|                                     |             +-----------KY172788_1_Gordionus_maori_isolate_OM01_cytochrome_oxidase_subunit_1_coi_gene_partial_cds_mitochondrial
+|                                     +-------------| (98)
+|                                                   +-----KY172814_1_Gordionus_maori_isolate_ID04_cytochrome_oxidase_subunit_1_coi_gene_partial_cds_mitochondrial
+|
++**MDV_M2
+
+
+Consensus tree in newick format: 
+
+(MDV_1STM:0.0000000000,(MDV_3M:0.0000022020,(MDV_FM1:0.0000022020,((AB741912_1_Gordionus_chinensis_mitochondrial_COI_gene_for_cytochrome_oxidase_subunit_I_partial_cds_specimen_voucher_personal_Takuya_Sato_TS287:0.0000029231,(((AB647253_1_Gordionus_sp_ZMH_V13318_mitochondrial_COI_gene_for_Cytochrome_Oxidase_Subunit_I_partial_cds:0.0000022020,AB741951_1_Gordionus_chinensis_mitochondrial_COI_gene_for_cytochrome_oxidase_subunit_I_partial_cds_specimen_voucher_personal_Takuya_Sato_TS263:0.0000022020)80:0.0024538151,AB741923_1_Gordionus_chinensis_mitochondrial_COI_gene_for_cytochrome_oxidase_subunit_I_partial_cds_specimen_voucher_personal_Takuya_Sato_TS211:0.0049155619)46:0.0024474085,AB647252_1_Gordionus_kii_mitochondrial_COI_gene_for_Cytochrome_Oxidase_Subunit_I_partial_cds:0.0000022020)54:0.0098464243)91:0.1904532899,(((MG257766_1_87-1619_UNVERIFIED_Gordionus_wolterstorffii_mitochondrion_sequence:0.0000022051,(MW421769_1_Gordionus_wolterstorffii_voucher_FOMNH20464_cytochrome_c_oxidase_subunit_I_COX1_gene_partial_cds_mitochondrial:0.0024153743,MW421771_1_Gordionus_wolterstorffii_voucher_HWML-112136_cytochrome_c_oxidase_subunit_I_COX1_gene_partial_cds_mitochondrial:0.0049843794)90:0.0049783300)100:0.2823344002,(MH349466_1_Gordionus_violaceus_isolate_N346B_cytochrome_oxidase_subunit_I_COI_gene_partial_cds_mitochondrial:0.0211475575,MH349467_1_Gordionus_violaceus_isolate_N346A_cytochrome_oxidase_subunit_I_COI_gene_partial_cds_mitochondrial:0.0000022051)99:0.2272575239)88:0.1267383890,((NC_044095_1_1-1542_Gordionus_alpestris_mitochondrion_complete_genome:0.0401052375,(OR136462_1_Gordionus_sp_m_RMFG-2023_voucher_Gordionus_montsenyensis_Nem3_cytochrome_c_oxidase_subunit_I_COX1_gene_partial_cds_mitochondrial:0.0000022020,OR136460_1_Gordionus_sp__m_RMFG-2023_voucher_Gordionus_montsenyensis_Nem6_cytochrome_c_oxidase_subunit_I__COX1__gene_partial_cds_mitochondrial:0.0000022020)89:0.0363640389)99:0.2300427308,(KY172788_1_Gordionus_maori_isolate_OM01_cytochrome_oxidase_subunit_1_coi_gene_partial_cds_mitochondrial:0.2246768767,KY172814_1_Gordionus_maori_isolate_ID04_cytochrome_oxidase_subunit_1_coi_gene_partial_cds_mitochondrial:0.1161206918)98:0.2614553945)90:0.1710673433)97:0.2204263371)100:0.2383641185)90:0.0025001994):0.0000022020,MDV_M2:0.0000000000);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t noout_trimmed_modified.fas.treefile -m "HKY{4.31888}+F{0.248567,0.245564,0.142506,0.363363}+I{0.466734}+G4{2.59424}" --length 407
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s noout_trimmed_modified.fas --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s noout_trimmed_modified.fas --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Nov 30 15:13:16 2024
+Total CPU time used: 1.597593 seconds (0h:0m:1s)
+Total wall-clock time used: 1.822853414 seconds (0h:0m:1s)
+
